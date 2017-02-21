@@ -8,5 +8,7 @@ whereas the 64-bit Ubuntu will show:
 
 Linux discworld 2.6.38-8-generic #42-Ubuntu SMP Mon Apr 11 03:31:50 UTC 2011 x86_64 x86_64 x86_64 GNU/Linux
 Shorter version:
+
 `$ uname -i`
+
 x86_64
