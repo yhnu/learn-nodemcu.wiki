@@ -12,3 +12,8 @@ Shorter version:
 `$ uname -i`
 
 x86_64
+
+`./bootstrap: 5: ./bootstrap: autoconf: not found `
+sudo apt-get install autoconf gperf
+
+
